@@ -49,7 +49,7 @@ https://github.com/BPerezLamarque/Scripts/tree/master/Biogeography_interactions
 }
 
 \references{
-Ibos Y, Sagnard A, Perez-Lamarque B. 2026. Assessing the effect of biogeography on the evolutionary conservatism of species interactions, in prep.
+Ibos Y, Sagnard A, Perez-Lamarque B. 2026. Assessing the effect of biogeography on the evolutionary conservatism of species interactions, bioRxiv, https://doi.org/10.64898/2026.11.30.770173
 }
 
 \author{Benoît Perez-Lamarque}

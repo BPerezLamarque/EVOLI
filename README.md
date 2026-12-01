@@ -14,7 +14,7 @@ More information on the EVOLI package and worked examples can be found in the fo
 
 - **Tutorial 2: <a href="https://github.com/BPerezLamarque/Scripts/tree/master/Cophylogenetic_signal">Measuring cophylogenetic signal in species interactions using ParaFit or PACo</a>** (citation: <a href="https://doi.org/10.1093/sysbio/syae013">Perez-Lamarque & Morlon, 2024; Systematic Biology</a>) 
 
-- **Tutorial 3: <a href="https://github.com/BPerezLamarque/Scripts/tree/master/Biogeography_interactions">Assessing the influence of biogeography on (co)phylogenetic signals in species interactions</a>** (citation: Ibos et al., 2026, in prep.) 
+- **Tutorial 3: <a href="https://github.com/BPerezLamarque/Scripts/tree/master/Biogeography_interactions">Assessing the influence of biogeography on (co)phylogenetic signals in species interactions</a>** (citation: <a href="https://doi.org/10.64898/2026.11.30.770173">Ibos et al., 2026, bioRxiv</a>) 
 
 
 <br>
@@ -48,7 +48,7 @@ Benoît Perez-Lamarque (benoit.perez-lamarque@utoulouse.fr)
 
 ### **Citation**
 
-Ibos Y, Sagnard A, Perez-Lamarque B (2026), Assessing the influence of biogeography on (co)phylogenetic signals in species interactions, in prep.
+Ibos Y, Sagnard A, Perez-Lamarque B (2026), Assessing the influence of biogeography on (co)phylogenetic signals in species interactions, bioRxiv, https://doi.org/10.64898/2026.11.30.770173.
 
 Perez-Lamarque B, Morlon H (2024), Distinguishing cophylogenetic signal from phylogenetic congruence clarifies the interplay between evolutionary history and species interactions, Systematic Biology, 73: 3.
 
