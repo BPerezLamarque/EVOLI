@@ -16,6 +16,9 @@ More information on the EVOLI package and worked examples can be found in the fo
 
 - **Tutorial 3: <a href="https://github.com/BPerezLamarque/Scripts/tree/master/Biogeography_interactions">Assessing the influence of biogeography on (co)phylogenetic signals in species interactions</a>** (citation: <a href="https://doi.org/10.64898/2026.11.30.770173">Ibos et al., 2026, bioRxiv</a>) 
 
+<br>
+
+EVOLI also includes a function to perform phylogenetically constrained PERMANOVA (`phylo_permanova`), accounting for phylogenetic relatedness among samples originating from different species through phylogenetically informed permutations.
 
 <br>
 
