@@ -15,7 +15,8 @@ Depends:
     GUniFrac,
     ggplot2,
     scales,
-    vegan
+    vegan,
+    permute
 Maintainer: Benoît Perez-Lamarque <benoit.perez-lamarque@utoulouse.fr>
 Encoding: UTF-8
 License: GPL-2
